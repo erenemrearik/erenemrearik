@@ -1,63 +1,74 @@
-<div align="center">
-  
-# Hi there, I'm Eren Emre Arik 👋
+ <div align="center">
 
-### Full-Stack Developer at [TRA Tech](https://github.com/TRA-Tech)
+# Hi, I'm Eren Emre Arık
 
-[![Website](https://img.shields.io/badge/🌐_Website-667eea?style=for-the-badge)](https://erenemrearik.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/erenemrearik)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erenemrearik)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/emrenos)
+### Full-Stack Developer
+
+Building digital products, scalable applications and meaningful software.
+
+[![Website](https://img.shields.io/badge/Website-erenemrearik.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://erenemrearik.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/erenemrearik)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erenemrearik)
 
 </div>
 
+---
 
-<div align="center">
+## About Me
+
+I'm a Full-Stack Developer based in Istanbul, Türkiye, passionate about building reliable, secure and user-focused digital products.
+
+My primary focus is backend development with **C#, ASP.NET Core and SQL Server**, combined with modern frontend technologies such as **React, Next.js and TypeScript**.
+
+I've worked on live fintech and cryptocurrency platforms, developing identity verification workflows, authentication systems, third-party integrations, administrative panels and performance-critical services.
+
+Beyond professional work, I enjoy building independent products, contributing to open source and exploring new technologies.
+
+- Backend development and RESTful API integrations
+- Fintech, cryptocurrency and third-party services
+- Modern web applications and administrative dashboards
+- Database design and performance optimization
+- Independent product development and open source
+
+Currently open to **Full-Stack Developer opportunities and freelance projects**.
+
+---
 
 ## Tech Stack
 
+<div align="center">
+
 <table>
 <tr>
-<td align="center" width="25%">
-<h3>Backend & Core</h3>
+<td align="center" width="33%">
+<h3>Backend</h3>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,python" />
 </td>
-<td align="center" width="25%">
+<td align="center" width="33%">
 <h3>Frontend</h3>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind" />
 </td>
-<td align="center" width="25%">
+<td align="center" width="33%">
 <h3>Database & Cache</h3>
-</td>
-<td align="center" width="25%">
-<h3>DevOps & Tools</h3>
+<img src="https://skillicons.dev/icons?i=mssql,postgres,redis" />
 </td>
 </tr>
 <tr>
-<td align="center">
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
+<td align="center" width="33%">
+<h3>DevOps & Tools</h3>
+<img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux,postman" />
 </td>
-<td align="center">
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
+<td align="center" width="33%">
+<h3>Mobile Development</h3>
+<img src="https://skillicons.dev/icons?i=swift" />
+<br/>
+SwiftUI · StoreKit 2
 </td>
-<td align="center">
-
-![MS SQL](https://img.shields.io/badge/MS_SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-</td>
-<td align="center">
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
+<td align="center" width="33%">
+<h3>Development Tools</h3>
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio" />
+<br/>
+Claude Code · Codex · Cursor · GitHub Copilot
 </td>
 </tr>
 </table>
@@ -66,3 +77,21 @@
 
 ---
 
+## Areas of Interest
+
+- **Backend Development:** Building maintainable APIs, services and integrations.
+- **Frontend Development:** Creating responsive and user-friendly web applications.
+- **Fintech & Web3:** Exploring financial systems, cryptocurrency exchange APIs and secure workflows.
+- **Performance Optimization:** Improving database queries, application performance and system reliability.
+- **Product Development:** Turning ideas into functional digital products.
+
+---
+
+<div align="center">
+
+### Let's build something meaningful.
+
+Have an idea, a project or an interesting opportunity?
+
+[**Let's connect →**](https://erenemrearik.com)
+</div>
